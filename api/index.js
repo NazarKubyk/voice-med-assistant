@@ -1,4 +1,5 @@
 import fs from "fs";
+import path from "path";
 import express from "express";
 import cors from "cors";
 import dotenv from "dotenv";
@@ -10,7 +11,7 @@ dotenv.config();
 // ---------- ENV ----------
 const GOOGLE_API_KEY = process.env.GOOGLE_API_KEY;
 if (!GOOGLE_API_KEY) {
-  throw new Error("GOOGLE_API_KEY is not set in .env");
+  throw new Error("GOOGLE_API_KEY is not set");
 }
 
 const client = new GoogleGenAI({ apiKey: GOOGLE_API_KEY });
@@ -21,16 +22,17 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-// ---------- LOAD SURVEY ----------
-const SURVEY = JSON.parse(
-  fs.readFileSync("Doctor_View-Veselibas_novertejuma_anketa_eng.json", "utf-8"),
+// ---------- LOAD SURVEY (safe path) ----------
+const SURVEY_PATH = path.join(
+  process.cwd(),
+  "Doctor_View-Veselibas_novertejuma_anketa_eng.json",
 );
+const SURVEY = JSON.parse(fs.readFileSync(SURVEY_PATH, "utf-8"));
 
-// ---------- STATE ----------
+// ---------- STATE (serverless: not persistent гарантовано) ----------
 const SESSIONS = {};
 
 // ---------- HELPERS ----------
-
 function log(msg) {
   console.log(`[LOG] ${msg}`);
 }
@@ -49,7 +51,7 @@ async function humanize(text) {
       return (result.text ?? "").trim();
     } catch (e) {
       log(`HUMANIZE ERROR ${attempt + 1}/3: ${e}`);
-      await new Promise((r) => setTimeout(r, 2000));
+      await new Promise((r) => setTimeout(r, 800));
     }
   }
   return text;
@@ -72,7 +74,6 @@ function extractJSON(text) {
 }
 
 // ---------- READY CLASSIFIER ----------
-
 async function classifyReady(userText) {
   const prompt = `
 User answer:
@@ -91,19 +92,15 @@ Return ONLY valid JSON:
         contents: prompt,
       });
       const data = extractJSON(result.text);
-
-      if (data && "ready" in data) {
-        return data.ready;
-      }
+      if (data && "ready" in data) return data.ready;
     } catch {
-      await new Promise((r) => setTimeout(r, 1000));
+      await new Promise((r) => setTimeout(r, 500));
     }
   }
   return null;
 }
 
 // ---------- SURVEY CLASSIFIER ----------
-
 async function classifyAnswer(question, userText) {
   const prompt = `
 You are a medical form answer classifier.
@@ -131,12 +128,17 @@ multi_select:
 integer:
 { "value": number | null }
 `;
+
   for (let i = 0; i < 3; i++) {
     try {
-      const result = await model.generateContent(prompt);
+      // ✅ FIX: тут був "model.generateContent" (model не існує)
+      const result = await client.models.generateContent({
+        model: GEMINI_MODEL,
+        contents: prompt,
+      });
       return extractJSON(result.text);
     } catch {
-      await new Promise((r) => setTimeout(r, 1000));
+      await new Promise((r) => setTimeout(r, 500));
     }
   }
   return null;
@@ -168,7 +170,6 @@ function nextQuestion(s) {
 }
 
 // ---------- ENDPOINTS ----------
-
 app.post("/start", async (req, res) => {
   const sid = uuidv4();
 
@@ -192,7 +193,10 @@ app.post("/start", async (req, res) => {
 });
 
 app.post("/answer", async (req, res) => {
-  const { session_id, text } = req.body;
+  const { session_id, text } = req.body || {};
+  if (!session_id || typeof text !== "string") {
+    return res.status(400).json({ detail: "Missing session_id or text" });
+  }
 
   if (!SESSIONS[session_id]) {
     return res.status(404).json({ detail: "Session not found" });
@@ -202,7 +206,7 @@ app.post("/answer", async (req, res) => {
   const userText = text.trim();
   log(`USER SAID: ${userText}`);
 
-  // ---------- WAIT FOR READY ----------
+  // WAIT FOR READY
   if (s.state === "WAIT_START") {
     const ready = await classifyReady(userText);
     if (ready === true) {
@@ -217,15 +221,13 @@ app.post("/answer", async (req, res) => {
     });
   }
 
-  // ---------- SURVEY ----------
+  // SURVEY
   const q = getQuestion(s);
   if (!q) {
-    fs.writeFileSync(
-      `result_${session_id}.json`,
-      JSON.stringify(s.answers, null, 2),
-    );
+    // ❗ На Vercel fs.writeFileSync небажано. Краще просто повернути результат.
     return res.json({
       say: await humanize("Thank you. The survey is complete."),
+      result: s.answers,
     });
   }
 
@@ -256,20 +258,14 @@ app.post("/answer", async (req, res) => {
 
   const nq = getQuestion(s);
   if (!nq) {
-    fs.writeFileSync(
-      `result_${session_id}.json`,
-      JSON.stringify(s.answers, null, 2),
-    );
     return res.json({
       say: await humanize("Thank you. The survey is complete."),
+      result: s.answers,
     });
   }
 
   res.json({ say: await humanize(nq.label) });
 });
 
-// ---------- RUN ----------
-const PORT = 8000;
-app.listen(PORT, "0.0.0.0", () => {
-  console.log(`Server running on http://0.0.0.0:${PORT}`);
-});
+// ✅ Vercel needs default export (no listen)
+export default app;
