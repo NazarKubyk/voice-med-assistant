@@ -1,0 +1,1271 @@
+{
+  "sections": [
+    {
+      "label": "General Questions",
+      "items": [
+        {
+          "id": 14949,
+          "label": "Indicate your gender.",
+          "description": null,
+          "response_type": "single_select",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": [
+            {
+              "id": 15075,
+              "code": "SK-1-1",
+              "label": "Male",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15076,
+              "code": "SK-1-2",
+              "label": "Female",
+              "description": null,
+              "is_selected": false
+            }
+          ]
+        },
+        {
+          "id": 14950,
+          "label": "Indicate your age.",
+          "description": null,
+          "response_type": "integer",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": []
+        }
+      ]
+    },
+    {
+      "label": "Complaints",
+      "items": [
+        {
+          "id": 14951,
+          "label": "Do you currently have any health complaints?",
+          "description": null,
+          "response_type": "single_select",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": [
+            {
+              "id": 15077,
+              "code": "SK-40-1",
+              "label": "Yes",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15078,
+              "code": "SK-40-2",
+              "label": "No",
+              "description": null,
+              "is_selected": false
+            }
+          ]
+        },
+        {
+          "id": 14952,
+          "label": "Select all applicable options in the menu below.",
+          "description": null,
+          "response_type": "multi_select",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": [
+            {
+              "id": 15079,
+              "code": "SK-69-1",
+              "label": "Unexplained abdominal pain or discomfort",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15080,
+              "code": "SK-69-2",
+              "label": "Vomiting or spitting blood",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15081,
+              "code": "SK-69-3",
+              "label": "Tarry black stools (melena)",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15082,
+              "code": "SK-69-4",
+              "label": "Bothersome belching",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15083,
+              "code": "SK-69-5",
+              "label": "Difficulty swallowing food or liquids",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15084,
+              "code": "SK-69-6",
+              "label": "Repeated vomiting or nausea",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15085,
+              "code": "SK-69-7",
+              "label": "Loss of appetite",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15086,
+              "code": "SK-69-8",
+              "label": "Pronounced feeling of fullness after eating",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15087,
+              "code": "SK-69-9",
+              "label": "Bothersome abdominal bloating",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15088,
+              "code": "SK-69-10",
+              "label": "Progressive weakness/fatigue",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15089,
+              "code": "SK-69-11",
+              "label": "Unexplained weight loss >5% in the last 12 months",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15090,
+              "code": "SK-69-12",
+              "label": "Recent change in bowel habits",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15091,
+              "code": "SK-69-13",
+              "label": "Blood in stool",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15092,
+              "code": "SK-69-14",
+              "label": "Acid reflux, heartburn",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15093,
+              "code": "SK-69-15",
+              "label": "Cough, hoarseness without a known reason",
+              "description": null,
+              "is_selected": false
+            }
+          ]
+        },
+        {
+          "id": 14953,
+          "label": "Please mark all areas where you have felt pain or discomfort recently",
+          "description": null,
+          "response_type": "multi_select",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": [
+            {
+              "id": 15094,
+              "code": "SK-74-1",
+              "label": "In the neck and upper part of the chest",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15095,
+              "code": "SK-74-2",
+              "label": "Behind the middle part of the sternum",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15096,
+              "code": "SK-74-3",
+              "label": "In the right hypochondrium (under the ribs)",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15097,
+              "code": "SK-74-4",
+              "label": "In the upper part of the abdomen (epigastrium, under the pit of the stomach)",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15098,
+              "code": "SK-74-5",
+              "label": "In the left hypochondrium (under the ribs)",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15099,
+              "code": "SK-74-6",
+              "label": "In the middle right side (right flank)",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15100,
+              "code": "SK-74-7",
+              "label": "Around the navel (middle abdomen)",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15101,
+              "code": "SK-74-8",
+              "label": "In the middle left side (left flank)",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15102,
+              "code": "SK-74-9",
+              "label": "In the lower right side above the groin",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15103,
+              "code": "SK-74-10",
+              "label": "Below the navel, in the lower abdomen (above the pubic bone)",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15104,
+              "code": "SK-74-11",
+              "label": "In the lower left side above the groin",
+              "description": null,
+              "is_selected": false
+            }
+          ]
+        },
+        {
+          "id": 14954,
+          "label": "How long have you been experiencing pain or discomfort?",
+          "description": null,
+          "response_type": "single_select",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": [
+            {
+              "id": 15105,
+              "code": "SK-12-1",
+              "label": "Less than 6 weeks",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15106,
+              "code": "SK-12-2",
+              "label": "6 weeks and longer",
+              "description": null,
+              "is_selected": false
+            }
+          ]
+        },
+        {
+          "id": 14955,
+          "label": "How long have your bowel movements been changed (constipation, diarrhea, too frequent / infrequent or changes in stool consistency)?",
+          "description": null,
+          "response_type": "single_select",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": [
+            {
+              "id": 15107,
+              "code": "SK-21.2-1",
+              "label": "less than 6 weeks in total",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15108,
+              "code": "SK-21.2-2",
+              "label": "At least 6 weeks but no more than 12 months",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15109,
+              "code": "SK-21.2-3",
+              "label": "Longer than 12 months",
+              "description": null,
+              "is_selected": false
+            }
+          ]
+        },
+        {
+          "id": 14956,
+          "label": "How long have you observed rectal bleeding (blood in stool / blood on toilet paper or in the toilet bowl)?",
+          "description": null,
+          "response_type": "single_select",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": [
+            {
+              "id": 15110,
+              "code": "SK-23-1",
+              "label": "In total, continues for no longer than 12 months",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15111,
+              "code": "SK-23-2",
+              "label": "In total, continues for longer than 12 months",
+              "description": null,
+              "is_selected": false
+            }
+          ]
+        },
+        {
+          "id": 14957,
+          "label": "Is there a palpable unexplained mass in the abdomen or rectum, or have any imaging tests revealed changes that could indicate a stomach or intestinal tumor?",
+          "description": null,
+          "response_type": "multi_select",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": [
+            {
+              "id": 15112,
+              "code": "SK-30-1",
+              "label": "Yes, there are changes in the examination",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15113,
+              "code": "SK-30-3",
+              "label": "Yes, a mass is palpable",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15114,
+              "code": "SK-30-2",
+              "label": "No",
+              "description": null,
+              "is_selected": false
+            }
+          ]
+        },
+        {
+          "id": 14958,
+          "label": "Has any first-degree relative (parents, siblings, children) been diagnosed with a malignant stomach or intestinal tumor?",
+          "description": null,
+          "response_type": "multi_select",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": [
+            {
+              "id": 15115,
+              "code": "SK-31-1",
+              "label": "Yes, stomach tumor",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15116,
+              "code": "SK-31-3",
+              "label": "Yes, colorectal tumor",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15117,
+              "code": "SK-31-2",
+              "label": "No",
+              "description": null,
+              "is_selected": false
+            }
+          ]
+        },
+        {
+          "id": 14959,
+          "label": "At what age was the relative diagnosed with a malignant stomach tumor? (If there are several cases, specify the youngest age at diagnosis)",
+          "description": null,
+          "response_type": "integer",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": []
+        },
+        {
+          "id": 14960,
+          "label": "At what age was the relative diagnosed with a malignant colorectal tumor? (If there are several cases, specify the youngest age at diagnosis)",
+          "description": null,
+          "response_type": "integer",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": []
+        }
+      ]
+    },
+    {
+      "label": "Examinations: Laboratory",
+      "items": [
+        {
+          "id": 14961,
+          "label": "Have there been any of the following changes in blood tests recently?",
+          "description": null,
+          "response_type": "multi_select",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": [
+            {
+              "id": 15118,
+              "code": "SK-35-1",
+              "label": "Low hemoglobin (Hb)",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15119,
+              "code": "SK-35-2",
+              "label": "Low ferritin",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15120,
+              "code": "SK-35-4",
+              "label": "Elevated platelet count",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15121,
+              "code": "SK-35-6",
+              "label": "None of the above",
+              "description": null,
+              "is_selected": false
+            }
+          ]
+        },
+        {
+          "id": 14962,
+          "label": "Indicate when these tests were performed.",
+          "description": null,
+          "response_type": "single_select",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": [
+            {
+              "id": 15122,
+              "code": "SK-51-1",
+              "label": "Within the last 3 months",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15123,
+              "code": "SK-51-2",
+              "label": "Within the last 3-6 months",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15124,
+              "code": "SK-51-3",
+              "label": "More than 6 months ago",
+              "description": null,
+              "is_selected": false
+            }
+          ]
+        },
+        {
+          "id": 14963,
+          "label": "Indicate your hemoglobin level (grams per liter or g/l)",
+          "description": null,
+          "response_type": "integer",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": []
+        },
+        {
+          "id": 14964,
+          "label": "Indicate the results of the latest tests (ferritin).",
+          "description": null,
+          "response_type": "single_select",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": [
+            {
+              "id": 15125,
+              "code": "SK-53-1",
+              "label": "< 30 ng/ml",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15126,
+              "code": "SK-53-2",
+              "label": "30-100 ng/ml",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15127,
+              "code": "SK-53-3",
+              "label": "100-200 ng/ml",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15128,
+              "code": "SK-53-4",
+              "label": "200-350 ng/ml",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15129,
+              "code": "SK-53-5",
+              "label": "> 350 ng/ml",
+              "description": null,
+              "is_selected": false
+            }
+          ]
+        },
+        {
+          "id": 14965,
+          "label": "Were any abnormalities found in the last stool test?",
+          "description": null,
+          "response_type": "multi_select",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": [
+            {
+              "id": 15130,
+              "code": "SK-34-1",
+              "label": "Yes, positive fecal occult blood test",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15131,
+              "code": "SK-34-2",
+              "label": "Yes, elevated calprotectin level",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15132,
+              "code": "SK-34-3",
+              "label": "No abnormalities found or stool tests were not performed",
+              "description": null,
+              "is_selected": false
+            }
+          ]
+        },
+        {
+          "id": 14966,
+          "label": "Indicate the latest fecal calprotectin level.",
+          "description": null,
+          "response_type": "single_select",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": [
+            {
+              "id": 15133,
+              "code": "SK-57-1",
+              "label": "< 100 mcg/g",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15134,
+              "code": "SK-57-2",
+              "label": "100-250 mcg/g",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15135,
+              "code": "SK-57-3",
+              "label": "> 250 mcg/g",
+              "description": null,
+              "is_selected": false
+            }
+          ]
+        },
+        {
+          "id": 14967,
+          "label": "Indicate if the following changes in blood tests have been observed recently",
+          "description": null,
+          "response_type": "multi_select",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": [
+            {
+              "id": 15136,
+              "code": "SK-76-1",
+              "label": "Elevated CRP or ESR",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15137,
+              "code": "SK-76-2",
+              "label": "Low albumin",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15138,
+              "code": "SK-76-3",
+              "label": "Elevated tissue transglutaminase (tTG) IgA/IgG level",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15139,
+              "code": "SK-76-4",
+              "label": "Pernicious anemia (autoimmune gastritis) antibodies found",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15140,
+              "code": "SK-76-5",
+              "label": "No",
+              "description": null,
+              "is_selected": false
+            }
+          ]
+        },
+        {
+          "id": 14968,
+          "label": "Indicate the blood transglutaminase level.",
+          "description": null,
+          "response_type": "single_select",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": [
+            {
+              "id": 15141,
+              "code": "SK-60-1",
+              "label": "< 4.0 U/ml",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15142,
+              "code": "SK-60-2",
+              "label": "4.0-10.0 U/mL",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15143,
+              "code": "SK-60-3",
+              "label": "> 10.0 U/mL",
+              "description": null,
+              "is_selected": false
+            }
+          ]
+        },
+        {
+          "id": 14969,
+          "label": "Indicate when the transglutaminase (tTG) was elevated",
+          "description": null,
+          "response_type": "single_select",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": [
+            {
+              "id": 15144,
+              "code": "SK-77-1",
+              "label": "Within the last 3 months",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15145,
+              "code": "SK-77-2",
+              "label": "Within the last 3-6 months",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15146,
+              "code": "SK-77-3",
+              "label": "Within the last 12 months",
+              "description": null,
+              "is_selected": false
+            }
+          ]
+        },
+        {
+          "id": 14970,
+          "label": "What is the Helicobacter pylori infection test result?",
+          "description": null,
+          "response_type": "single_select",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": [
+            {
+              "id": 15147,
+              "code": "SK-62-1",
+              "label": "Yes, currently infected",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15148,
+              "code": "SK-62-2",
+              "label": "Successful eradication of the bacterium confirmed",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15149,
+              "code": "SK-62-3",
+              "label": "Infection not found",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15150,
+              "code": "SK-62-4",
+              "label": "Examination not performed",
+              "description": null,
+              "is_selected": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Examinations: Endoscopy",
+      "items": [
+        {
+          "id": 14971,
+          "label": "Have you ever had an upper endoscopy or a lower endoscopy?",
+          "description": null,
+          "response_type": "multi_select",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": [
+            {
+              "id": 15151,
+              "code": "SK-49-1",
+              "label": "Yes, upper endoscopy",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15152,
+              "code": "SK-49-2",
+              "label": "Yes, lower endoscopy",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15153,
+              "code": "SK-49-4",
+              "label": "No",
+              "description": null,
+              "is_selected": false
+            }
+          ]
+        },
+        {
+          "id": 14972,
+          "label": "When was the last upper endoscopy performed?",
+          "description": null,
+          "response_type": "date",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": []
+        },
+        {
+          "id": 14973,
+          "label": "Has the upper endoscopy report ever mentioned any of the following findings?",
+          "description": null,
+          "response_type": "multi_select",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": [
+            {
+              "id": 15154,
+              "code": "SK-50-1",
+              "label": "Stomach malignancy",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15155,
+              "code": "SK-50-2",
+              "label": "Esophageal malignancy",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15156,
+              "code": "SK-50-3",
+              "label": "Gastric lymphoma",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15157,
+              "code": "SK-50-4",
+              "label": "Gastric GIST tumor",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15158,
+              "code": "SK-50-5",
+              "label": "Gastric neuroendocrine tumor (NET)",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15159,
+              "code": "SK-50-6",
+              "label": "Submucosal mass",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15160,
+              "code": "SK-50-7",
+              "label": "Gastric atrophy",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15161,
+              "code": "SK-50-8",
+              "label": "Intestinal metaplasia in the stomach",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15162,
+              "code": "SK-50-9",
+              "label": "Gastric dysplasia",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15163,
+              "code": "SK-50-10",
+              "label": "Autoimmune gastritis",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15164,
+              "code": "SK-50-11",
+              "label": "Stomach ulcer",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15165,
+              "code": "SK-50-12",
+              "label": "Gastric polyps",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15166,
+              "code": "SK-50-13",
+              "label": "Barrett's esophagus",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15167,
+              "code": "SK-50-14",
+              "label": "Reflux esophagitis",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15168,
+              "code": "SK-50-15",
+              "label": "No",
+              "description": null,
+              "is_selected": false
+            }
+          ]
+        },
+        {
+          "id": 14974,
+          "label": "When was the last lower endoscopy performed?",
+          "description": null,
+          "response_type": "date",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": []
+        },
+        {
+          "id": 14975,
+          "label": "Has the lower endoscopy report ever mentioned any of the following findings?",
+          "description": null,
+          "response_type": "multi_select",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": [
+            {
+              "id": 15169,
+              "code": "SK-81-1",
+              "label": "Colorectal malignancy",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15170,
+              "code": "SK-81-2",
+              "label": "Ulcerative colitis",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15171,
+              "code": "SK-81-3",
+              "label": "Crohn's disease",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15172,
+              "code": "SK-81-4",
+              "label": "Colorectal polyps",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15173,
+              "code": "SK-81-5",
+              "label": "Colorectal submucosal mass",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15174,
+              "code": "SK-81-6",
+              "label": "No",
+              "description": null,
+              "is_selected": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Diseases",
+      "items": [
+        {
+          "id": 14976,
+          "label": "Have you been diagnosed with any of these conditions?",
+          "description": null,
+          "response_type": "multi_select",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": [
+            {
+              "id": 15175,
+              "code": "SK-83-1",
+              "label": "Newly diagnosed liver cirrhosis/Portal hypertension",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15176,
+              "code": "SK-83-2",
+              "label": "Malignant tumor of unknown origin",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15177,
+              "code": "SK-83-3",
+              "label": "Hemorrhoids",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15178,
+              "code": "SK-83-4",
+              "label": "Celiac disease (gluten intolerance)",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15179,
+              "code": "SK-83-5",
+              "label": "Inherited mutations or polyposis",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15180,
+              "code": "SK-83-13",
+              "label": "No",
+              "description": null,
+              "is_selected": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Prescribed Treatment",
+      "items": [
+        {
+          "id": 14977,
+          "label": "Are you following a gluten-free diet?",
+          "description": null,
+          "response_type": "single_select",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": [
+            {
+              "id": 15181,
+              "code": "SK-64-1",
+              "label": "Strictly follow",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15182,
+              "code": "SK-64-3",
+              "label": "Partially follow",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15183,
+              "code": "SK-64-4",
+              "label": "Do not follow",
+              "description": null,
+              "is_selected": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Medications",
+      "items": [
+        {
+          "id": 14978,
+          "label": "Are you taking doctor-prescribed acid blockers (proton pump inhibitors), such as omeprazole, esomeprazole, pantoprazole, etc.?",
+          "description": null,
+          "response_type": "single_select",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": [
+            {
+              "id": 15184,
+              "code": "SK-66-1",
+              "label": "Yes, I use them periodically when I have symptoms",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15185,
+              "code": "SK-66-2",
+              "label": "Yes, I take or have tried to take a double dose regularly for 6-8 weeks",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15186,
+              "code": "SK-66-3",
+              "label": "No",
+              "description": null,
+              "is_selected": false
+            }
+          ]
+        },
+        {
+          "id": 14979,
+          "label": "Was the iron deficiency treated with 100 mg of iron for at least 4-6 weeks?",
+          "description": null,
+          "response_type": "single_select",
+          "is_required": null,
+          "rec_value_integer": null,
+          "rec_value_decimal": null,
+          "rec_value_date": null,
+          "rec_value_datetime": null,
+          "rec_value_text": null,
+          "response_options": [
+            {
+              "id": 15187,
+              "code": "SK-67-1",
+              "label": "Yes",
+              "description": null,
+              "is_selected": false
+            },
+            {
+              "id": 15188,
+              "code": "SK-67-2",
+              "label": "No",
+              "description": null,
+              "is_selected": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "form_description": "Health Assessment Questionnaire",
+  "reviewable_response": null,
+  "is_submitted": false,
+  "response_id": 16758,
+  "form_label": "Health Assessment Questionnaire",
+  "is_all_done": false
+}
